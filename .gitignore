@@ -1,0 +1,7 @@
+# Eagle backup files
+*.b#*
+*.s#*
+*.l#*
+*.erc
+*.drc
+*.pro
